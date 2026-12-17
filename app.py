@@ -1,2 +1,1 @@
-print("v3")
-print("from branch")
+print("版本B")
